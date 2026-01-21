@@ -1,0 +1,3 @@
+include roi_geometry/core.pyx
+include README.md
+include roi_geometry/core.pyx
