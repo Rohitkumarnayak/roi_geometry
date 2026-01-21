@@ -1,0 +1,25 @@
+ROI_GEOMETRY LICENSE AGREEMENT
+
+Copyright (c) 2026 YOUR NAME / YOUR COMPANY
+All rights reserved.
+
+Permission is hereby granted to any individual or organization to use
+the roi_geometry software package in compiled (binary) form for personal
+or commercial purposes.
+
+RESTRICTIONS:
+1. The source code of roi_geometry is proprietary and confidential.
+2. You may NOT:
+   - Access, view, reverse engineer, decompile, or disassemble the source code.
+   - Copy, modify, translate, or create derivative works from the source code.
+   - Redistribute the source code in any form.
+3. You may distribute applications that depend on this package, provided
+   the package itself is not exposed in source form.
+
+DISCLAIMER:
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
