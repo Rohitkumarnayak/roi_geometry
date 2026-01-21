@@ -27,4 +27,4 @@ The package is distributed in **compiled binary form** to protect source code.
 Install using pip (wheel file):
 
 ```bash
-pip install roi_geometry-1.0.0-*.whl
+pip install https://github.com/Rohitkumarnayak/roi_geometry/releases/download/v1.0.0/roi_geometry-1.0.0-cp312-cp312-win_amd64.whl
